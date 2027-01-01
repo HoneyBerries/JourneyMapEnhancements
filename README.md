@@ -37,15 +37,15 @@ Some restrictions are enforced by the server, so changing them on your side woul
 
 ## Requirements
 
-- Minecraft 26.3
+- Minecraft 26.4.1
 - Fabric Loader 0.19.5 or newer
 - Java 25 or newer
 - [Fabric API](https://modrinth.com/mod/fabric-api)
-- [JourneyMap](https://modrinth.com/mod/journeymap) 26.3-6.0.0 or newer (currently built against 26.3-6.0.12)
+- [JourneyMap](https://modrinth.com/mod/journeymap) 26.3-6.0.0 or newer (currently built against 26.4.1-6.0.13)
 
 ## Installation
 
-1. Install Fabric Loader for Minecraft 26.3.
+1. Install Fabric Loader for Minecraft 26.4.1.
 2. Put Fabric API, JourneyMap and the JourneyMapEnhancements jar in your `mods` folder.
 3. Start the game.
 
